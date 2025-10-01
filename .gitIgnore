@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+ENV/
+env/
+
+# Logs
+*.log
+
+# Credentials & secrets
+.env
+credentials.json
+authorized_user.json
+
+# OS files
+.DS_Store
+Thumbs.db
